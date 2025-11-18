@@ -16,8 +16,8 @@
 
 ### 2025
 
-#### January
-- [2025-01-18 - Apple Sign In Implementation Plan](Apple-Sign-In-Implementation-Plan)
+#### November
+- [2025-11-18 - Apple Sign In Implementation Plan](Apple-Sign-In-Implementation-Plan)
 
 ---
 
